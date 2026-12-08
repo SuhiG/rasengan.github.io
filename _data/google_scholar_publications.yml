@@ -2,7 +2,7 @@
   authors: "T Leleu, S Gunathilaka, F Ghimenti, S Ganguli"
   venue: "arXiv preprint arXiv:2602.03132, 2026"
   year: 2026
-  citations: 1
+  citations: 2
   scholar_url: ""
 - title: "Chaotic-Amplitude-Controlled Coherent Ising Machines: Extensions to Quadratic Unconstrained Binary Optimisation and Simplified Models"
   authors: "SHGM Don, MSH GUNATHILAKA"
@@ -14,25 +14,25 @@
   authors: "T Aonishi, T Nagasawa, T Koizumi, MDSH Gunathilaka, K Mimura, ..."
   venue: "IEEE Access 12, 175843-175865, 2024"
   year: 2024
-  citations: 11
+  citations: 12
   scholar_url: ""
 - title: "L0-regularized compressed sensing with mean-field coherent Ising machines"
   authors: "MDSH Gunathilaka, Y Inui, S Kako, K Mimura, M Okada, Y Yamamoto, ..."
   venue: "arXiv preprint arXiv:2405.00366, 2024"
   year: 2024
-  citations: 2
+  citations: 3
   scholar_url: ""
 - title: "Mean-field coherent Ising machines with artificial Zeeman terms"
   authors: "SHG Mastiyage Don, Y Inui, S Kako, Y Yamamoto, T Aonishi"
   venue: "Journal of Applied Physics 134, 2023"
   year: 2023
-  citations: 19
+  citations: 20
   scholar_url: ""
 - title: "Effective implementation of -regularised compressed sensing with chaotic-amplitude-controlled coherent Ising machines"
   authors: "MDSH Gunathilaka, S Kako, Y Inui, K Mimura, M Okada, Y Yamamoto, ..."
   venue: "Scientific Reports 13, 16140, 2023"
   year: 2023
-  citations: 13
+  citations: 14
   scholar_url: ""
 - title: "Control of amplitude homogeneity in coherent Ising machines with artificial Zeeman terms"
   authors: "Y Inui, MDSH Gunathilaka, S Kako, T Aonishi, Y Yamamoto"
